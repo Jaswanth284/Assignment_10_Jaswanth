@@ -1,0 +1,11 @@
+| Model | Origin | Horsepower | MPG |
+| ----- | ------ | ---------- | --- |
+| CarA  | USA    | 110        | 25  |
+| CarB  | USA    | 150        | 18  |
+| CarC  | USA    | 180        | 20  |
+| CarD  | Europe | 95         | 35  |
+| CarE  | Europe | 130        | 30  |
+| CarF  | Europe | 160        | 26  |
+| CarG  | Japan  | 80         | 40  |
+| CarH  | Japan  | 110        | 33  |
+| CarI  | Japan  | 140        | 29  |
